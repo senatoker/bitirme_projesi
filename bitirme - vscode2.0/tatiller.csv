@@ -1,0 +1,31 @@
+# Dini bayramlar ve arifeler (Diyanet takvimi). Her yeni yil icin satir ekleyin.
+# Sabit tatiller (1 Ocak, 23 Nisan, 1 Mayis, 19 Mayis, 15 Temmuz, 30 Agustos, 29 Ekim ve 28 Ekim arifesi) ayarlar.py'de otomatik.
+# tur: bayram = resmi tatil gunu, arife = yarim gun
+tarih,tur,aciklama
+2025-03-29,arife,Ramazan Bayrami arifesi
+2025-03-30,bayram,Ramazan Bayrami 1
+2025-03-31,bayram,Ramazan Bayrami 2
+2025-04-01,bayram,Ramazan Bayrami 3
+2025-06-05,arife,Kurban Bayrami arifesi
+2025-06-06,bayram,Kurban Bayrami 1
+2025-06-07,bayram,Kurban Bayrami 2
+2025-06-08,bayram,Kurban Bayrami 3
+2025-06-09,bayram,Kurban Bayrami 4
+2026-03-19,arife,Ramazan Bayrami arifesi
+2026-03-20,bayram,Ramazan Bayrami 1
+2026-03-21,bayram,Ramazan Bayrami 2
+2026-03-22,bayram,Ramazan Bayrami 3
+2026-05-26,arife,Kurban Bayrami arifesi
+2026-05-27,bayram,Kurban Bayrami 1
+2026-05-28,bayram,Kurban Bayrami 2
+2026-05-29,bayram,Kurban Bayrami 3
+2026-05-30,bayram,Kurban Bayrami 4
+2027-03-08,arife,Ramazan Bayrami arifesi
+2027-03-09,bayram,Ramazan Bayrami 1
+2027-03-10,bayram,Ramazan Bayrami 2
+2027-03-11,bayram,Ramazan Bayrami 3
+2027-05-15,arife,Kurban Bayrami arifesi
+2027-05-16,bayram,Kurban Bayrami 1
+2027-05-17,bayram,Kurban Bayrami 2
+2027-05-18,bayram,Kurban Bayrami 3
+2027-05-19,bayram,Kurban Bayrami 4
